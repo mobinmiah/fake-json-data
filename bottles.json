@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "name": "AquaFlow",
+    "color": "Blue",
+    "capacity": "500ml",
+    "material": "Plastic",
+    "price": 120,
+    "weight": "150g",
+    "lifespan": "2 years",
+    "canHoldHotWater": false,
+    "image": "https://example.com/images/aquaflow.jpg"
+  },
+  {
+    "id": 2,
+    "name": "EcoSip",
+    "color": "Green",
+    "capacity": "750ml",
+    "material": "Glass",
+    "price": 250,
+    "weight": "400g",
+    "lifespan": "5 years",
+    "canHoldHotWater": false,
+    "image": "https://example.com/images/ecosip.jpg"
+  },
+  {
+    "id": 3,
+    "name": "SteelMate",
+    "color": "Red",
+    "capacity": "1L",
+    "material": "Stainless Steel",
+    "price": 450,
+    "weight": "600g",
+    "lifespan": "10 years",
+    "canHoldHotWater": true,
+    "image": "https://example.com/images/steelmate.jpg"
+  },
+  {
+    "id": 4,
+    "name": "SunnyBottle",
+    "color": "Yellow",
+    "capacity": "350ml",
+    "material": "Plastic",
+    "price": 90,
+    "weight": "120g",
+    "lifespan": "1 year",
+    "canHoldHotWater": false,
+    "image": "https://example.com/images/sunnybottle.jpg"
+  },
+  {
+    "id": 5,
+    "name": "HydroMax",
+    "color": "Black",
+    "capacity": "2L",
+    "material": "Aluminum",
+    "price": 600,
+    "weight": "800g",
+    "lifespan": "8 years",
+    "canHoldHotWater": true,
+    "image": "https://example.com/images/hydromax.jpg"
+  }
+]
